@@ -29,6 +29,12 @@ npm run dev
 
 Open http://localhost:5173
 
+## Live site (GitHub Pages)
+
+https://jitzk07.github.io/Astroweb/
+
+Pushes to `main` auto-deploy via GitHub Actions.
+
 ## Build
 
 ```bash
