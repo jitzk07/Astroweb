@@ -1,0 +1,110 @@
+.chat-page-header {
+  padding: 2rem 0 1rem;
+  text-align: center;
+  background: linear-gradient(180deg, #f8f0ff 0%, transparent 100%);
+  margin: 0 -1.25rem 1rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.chat-page-header h1 {
+  font-size: 1.75rem;
+  color: var(--primary-dark);
+}
+
+.chat-page-header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-top: 0.35rem;
+}
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.sort-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sort-filter label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.sort-filter select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  background: var(--surface);
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.cat-tab {
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: var(--bg);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+
+.cat-tab:hover,
+.cat-tab.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.clear-btn {
+  background: none;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.75rem;
+}
+
+.clear-btn:hover {
+  text-decoration: underline;
+}
+
+.astro-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.25rem;
+}
+
+.load-more-wrap {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.no-results {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 3rem;
+}
+
+@media (max-width: 600px) {
+  .astro-list {
+    grid-template-columns: 1fr;
+  }
+}

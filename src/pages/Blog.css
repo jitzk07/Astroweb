@@ -1,0 +1,11 @@
+.blog-page-title {
+  font-size: 1.75rem;
+  color: var(--primary-dark);
+  text-align: center;
+  margin: 1.5rem 0 2rem;
+}
+
+.blog-page .blog-list {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
